@@ -1,6 +1,10 @@
 
 ## Team Pivoters
+
 Team Logo:
+
+<img width="291" height="248" alt="pivotlogo" src="https://github.com/user-attachments/assets/a242d31a-5269-4009-9c50-9b0068675ed3" />
+
 Team Music:
 
 ## Project Synopsis
