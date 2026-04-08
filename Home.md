@@ -17,8 +17,8 @@ Rupert Lu |  |  |  |
 Danny Argudo |  |  | | 
 
 #### Team Communication
-Jerry Xiao: jxiao45@stanford.edu
-Boom Iamphongsai: athipati@stanford.edu
-Nick Yan: nyan24@stanford.edu
-Rupert Lu:
-Danny Argudo:
+* Jerry Xiao: jxiao45@stanford.edu
+* Boom Iamphongsai: athipati@stanford.edu
+* Nick Yan: nyan24@stanford.edu
+* Rupert Lu: rupertlu@stanford.edu
+* Danny Argudo: danny06@stanford.edu
