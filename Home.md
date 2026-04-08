@@ -14,7 +14,7 @@ Our team is going to build a real-time interview simulation app. This app will b
 
 | Member | Skills | Personal Traits | Desired Growth | Weaknesses |
 | :--- | :--- | :--- | :--- | :--- |
-| **Jerry Xiao** | Software Dev/Architecture, AI/ML, Game Dev (C++, C#) | Creative, curious, lifelong learner | Team-based software collaboration | Communication skills |
+| **Jerry Xiao** | Software Dev/Architecture, AI/ML, Game Dev (C++, C#) | Creative, curious, learns something new every day | Team-based software collaboration | Communication skills |
 | **Boom Iamphongsai** | General Software Dev, Backend, AI/ML Research | Diligent, motivated, user-focused | Real-world large-scale project experience | End-to-end large-scale dev experience |
 | **Nick Yan** | AI/ML, Backend, Frontend/Database | Dependable, burst-worker | Cross-functional skill acquisition | General end-to-end software dev |
 | **Rupert Lu** | | | | |
