@@ -12,7 +12,7 @@ Member | Skills | Personal Traits | Desired Growth | Weaknesses
 --- | --- | --- | --- | ---
 Jerry Xiao | Software Development/Architecture, AI/ML, Game Dev (C++, C#)  | creative, curious, learns something new every day | Working on software with teams | Communication skills
 Boom Iamphongsai | General Software Development, Backend Development, AI and ML Research | diligent, motivated, user-focused | Experience developing an actual large scale project that has real world usage | Lack of end-to-end large scale development experience
-Nick Yan |  |  | | 
+Nick Yan | AI/ML, backend, some frontend/database | tends to work in bursts | Picking up other teammates' skills on a need-to-know basis | General end-to-end software development
 Rupert Lu |  |  |  | 
 Danny Argudo |  |  | | 
 
