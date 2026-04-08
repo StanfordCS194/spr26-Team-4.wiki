@@ -23,7 +23,7 @@ Our team is going to build a real-time interview simulation app. This app will b
 ## Team Member Photos
 | Member | Photo |
 | :--- | :--- |
-| **Jerry Xiao** | <img width="100" height="150" alt="Screenshot 2026-04-07 at 7 21 38 PM" src="https://github.com/user-attachments/assets/a802b4ef-7e39-415f-98b9-d66fe89fc315" /> |
+| **Jerry Xiao** | <img width="120" height="150" alt="Screenshot 2026-04-07 at 7 21 38 PM" src="https://github.com/user-attachments/assets/a802b4ef-7e39-415f-98b9-d66fe89fc315" /> |
 | **Boom Iamphongsai** | ![linkedin_image](https://github.com/user-attachments/assets/a0be2ac4-ff29-4b11-a2af-b26d3edd530c) |
 | **Nick Yan** | |
 | **Rupert Lu** | |
