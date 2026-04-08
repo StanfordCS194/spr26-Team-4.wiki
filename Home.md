@@ -1,4 +1,3 @@
-### Home
 
 ## Team Pivoters
 Team Logo:
