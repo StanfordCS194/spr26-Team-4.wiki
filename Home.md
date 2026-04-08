@@ -12,15 +12,22 @@ Our team is going to build a real-time interview simulation app. This app will b
 
 ## Team Members
 
-| Member | Photo | Skills | Personal Traits | Desired Growth | Weaknesses |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| **Jerry Xiao** | 
-<img width="134" height="169" alt="Screenshot 2026-04-07 at 7 11 33 PM" src="https://github.com/user-attachments/assets/cc06534a-a4af-41f4-91d9-028f05b7b09a" />
-| Software Dev/Architecture, AI/ML, Game Dev (C++, C#) | Creative, curious, lifelong learner | Team-based software collaboration | Communication skills |
-| **Boom Iamphongsai** | | General Software Dev, Backend, AI/ML Research | Diligent, motivated, user-focused | Real-world large-scale project experience | End-to-end large-scale dev experience |
-| **Nick Yan** | | AI/ML, Backend, Frontend/Database | Dependable, burst-worker | Cross-functional skill acquisition | General end-to-end software dev |
-| **Rupert Lu** | | | | | |
-| **Danny Argudo** | | | | | |
+| Member | Skills | Personal Traits | Desired Growth | Weaknesses |
+| :--- | :--- | :--- | :--- | :--- |
+| **Jerry Xiao** | Software Dev/Architecture, AI/ML, Game Dev (C++, C#) | Creative, curious, lifelong learner | Team-based software collaboration | Communication skills |
+| **Boom Iamphongsai** | General Software Dev, Backend, AI/ML Research | Diligent, motivated, user-focused | Real-world large-scale project experience | End-to-end large-scale dev experience |
+| **Nick Yan** | AI/ML, Backend, Frontend/Database | Dependable, burst-worker | Cross-functional skill acquisition | General end-to-end software dev |
+| **Rupert Lu** | | | | |
+| **Danny Argudo** | | | | |
+
+## Team Member Photos
+| Member | Photo |
+| :--- | :--- |
+| **Jerry Xiao** | <img width="134" height="169" alt="Screenshot 2026-04-07 at 7 11 33 PM" src="https://github.com/user-attachments/assets/db50774f-f5eb-4a81-b1ae-ee0ee8f868ef" /> |
+| **Boom Iamphongsai** | |
+| **Nick Yan** | |
+| **Rupert Lu** | |
+| **Danny Argudo** | |
 
 #### Team Communication
 * Jerry Xiao: jxiao45@stanford.edu
