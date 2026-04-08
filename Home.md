@@ -1,0 +1,25 @@
+### Home
+
+## Team Pivoters
+Team Logo:
+Team Music:
+
+## Project Synopsis
+
+
+## Team Members
+
+Member | Skills | Personal Traits | Desired Growth | Weaknesses
+--- | --- | --- | --- | ---
+Jerry Xiao | Software Development/Architecture, AI/ML, Game Dev (C++, C#)  | creative, curious, learns something new every day | Working on software with teams | Communication skills
+Boom Iamphongsai |  |  |  | 
+Nick Yan |  |  | | 
+Rupert Lu |  |  |  | 
+Danny Argudo |  |  | | 
+
+#### Team Communication
+Jerry Xiao: jxiao45@stanford.edu
+Boom Iamphongsai: athipati@stanford.edu
+Nick Yan: nyan24@stanford.edu
+Rupert Lu:
+Danny Argudo:
