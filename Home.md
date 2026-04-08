@@ -24,7 +24,7 @@ Our team is going to build a real-time interview simulation app. This app will b
 | Member | Photo |
 | :--- | :--- |
 | **Jerry Xiao** | <img width="120" height="150" alt="Screenshot 2026-04-07 at 7 21 38 PM" src="https://github.com/user-attachments/assets/a802b4ef-7e39-415f-98b9-d66fe89fc315" /> |
-| **Boom Iamphongsai** | ![linkedin_image](https://github.com/user-attachments/assets/a0be2ac4-ff29-4b11-a2af-b26d3edd530c) |
+| **Boom Iamphongsai** | <img height="150" alt="boom_image" src="https://github.com/user-attachments/assets/a0be2ac4-ff29-4b11-a2af-b26d3edd530c" /> |
 | **Nick Yan** | <img height="150" alt="nick_image" src="https://github.com/StanfordCS194/spr26-Team-4/blob/main/images/nick_cs194w.png" /> |
 | **Rupert Lu** | |
 | **Danny Argudo** | <img width="150" height="150" src="https://github.com/StanfordCS194/spr26-Team-4/blob/d2813bbbc0744fe1645137f467a5f1747061e215/images/danny.JPEG" /> |
