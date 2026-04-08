@@ -12,14 +12,14 @@ Our team is going to build a real-time interview simulation app. This app will b
 
 ## Team Members
 
-Member | Photo | Skills | Personal Traits | Desired Growth | Weaknesses
---- |  --- | --- | --- | --- | ---
+Member | Skills | Personal Traits | Desired Growth | Weaknesses
+--- | --- | --- | --- | ---
 
-Jerry Xiao |  | Software Development/Architecture, AI/ML, Game Dev (C++, C#)  | creative, curious, learns something new every day | Working on software with teams | Communication skills
-Boom Iamphongsai |  | General Software Development, Backend Development, AI and ML Research | diligent, motivated, user-focused | Experience developing an actual large scale project that has real world usage | Lack of end-to-end large scale development experience
-Nick Yan | | AI/ML, backend, some frontend/database | dependable, tends to work in bursts | Picking up other teammates' skills on a need-to-know basis | General end-to-end software development
-Rupert Lu |  | |  |  | 
-Danny Argudo | | |  | | 
+Jerry Xiao |  Software Development/Architecture, AI/ML, Game Dev (C++, C#)  | creative, curious, learns something new every day | Working on software with teams | Communication skills
+Boom Iamphongsai |  General Software Development, Backend Development, AI and ML Research | diligent, motivated, user-focused | Experience developing an actual large scale project that has real world usage | Lack of end-to-end large scale development experience
+Nick Yan | AI/ML, backend, some frontend/database | dependable, tends to work in bursts | Picking up other teammates' skills on a need-to-know basis | General end-to-end software development
+Rupert Lu |  |  |  | 
+Danny Argudo | |  | | 
 
 #### Team Communication
 * Jerry Xiao: jxiao45@stanford.edu
