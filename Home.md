@@ -13,7 +13,7 @@ Our team is going to build a real-time interview simulation app. This app will b
 ## Team Members
 
 Member | Photo | Skills | Personal Traits | Desired Growth | Weaknesses
---- |  --- | --- | --- | ---
+--- |  --- | --- | --- | --- | ---
 
 Jerry Xiao | <img width="134" height="169" alt="Screenshot 2026-04-07 at 7 11 33 PM" src="https://github.com/user-attachments/assets/67b4751f-c59d-47be-bd99-67ad2ea1f018" /> | Software Development/Architecture, AI/ML, Game Dev (C++, C#)  | creative, curious, learns something new every day | Working on software with teams | Communication skills
 Boom Iamphongsai |  | General Software Development, Backend Development, AI and ML Research | diligent, motivated, user-focused | Experience developing an actual large scale project that has real world usage | Lack of end-to-end large scale development experience
