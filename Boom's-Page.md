@@ -1,0 +1,1 @@
+This is an example of Boom's wiki page.
