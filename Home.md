@@ -27,7 +27,7 @@ Our team is going to build a real-time interview simulation app. This app will b
 | **Boom Iamphongsai** | ![linkedin_image](https://github.com/user-attachments/assets/a0be2ac4-ff29-4b11-a2af-b26d3edd530c) |
 | **Nick Yan** | |
 | **Rupert Lu** | |
-| **Danny Argudo** | |
+| **Danny Argudo** | <img src="danny.JPEG" width="250"/> |
 
 #### Team Communication
 * Jerry Xiao: jxiao45@stanford.edu
