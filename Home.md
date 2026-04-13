@@ -29,6 +29,9 @@ Our team is going to build a real-time interview simulation app. This app will b
 | **Rupert Lu** | |
 | **Danny Argudo** | <img width="150" height="150" src="https://github.com/StanfordCS194/spr26-Team-4/blob/d2813bbbc0744fe1645137f467a5f1747061e215/images/danny.JPEG" /> |
 
+### Initial Product Requirements Document
+[Initial PRD](https://docs.google.com/document/d/1rRXSSNDNGweduD9pPRS1R5XXbj0uCnuw3LnHLY25HuY/edit?usp=sharing)
+
 #### Team Communication
 * Jerry Xiao: jxiao45@stanford.edu
 * Boom Iamphongsai: athipati@stanford.edu
