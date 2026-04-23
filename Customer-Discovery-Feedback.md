@@ -4,6 +4,11 @@ To determine our target audience, we identified who would benefit most from our 
 Therefore, we interacted with three people: two are college-aged sophomores at Stanford preparing to interview for jobs next summer, and the other is a Senior Tech Advisor/Manager at FedEx, a Fortune 500 company, who has administered several behavioral interviews before.
 
 ## Prototype
-[information TBD]
+Our prototype is a web application available [text](https://spr26-team-4.vercel.app/). It uses Vapi.ai's API for voice synthesis and an LLM for prompting, built to transcribe the user's microphone input as text to be processed by Vapi.ai, which then outputs a text response leveraging foundation models to provide feedback. We tracked passive data (call duration, response latency) and objective AI-generated scores (Clarity/Confidence).
 
 ## Data Collected
+| Participant | Role | Duration | Feel Short? | Feels Reflective? | AI Clarity | AI Confidence | Other Feedback |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **User A** | Stanford Student | tba | tba | tba | tba| tba | tba |
+| **User B** | Stanford Student | tba | tba | tba | tba| tba | tba |
+| **User C** | FedEx Manager | tba | tba | tba | tba| tba | tba |
