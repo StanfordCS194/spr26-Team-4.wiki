@@ -13,4 +13,4 @@ Our prototype is a web application available [here](https://spr26-team-4.vercel.
 | **User A** | Stanford Student | tba | tba | tba | tba | tba | tba |
 | **User B** | Stanford Student | tba | tba | tba | tba | tba | tba |
 | **User C** | Harvey Mudd Student | tba | tba | tba | tba | tba | tba |
-| **User D** | FedEx Manager | 396s | 4/10 | 3/10 | Regular Time | Yes (accurate feedback about not going into enough technical detail) | Good product; micro-feedback is good, but needs more specific improvements/judgment (e.g. feedback on tone); consult SMART framework |
+| **User D** | FedEx Manager | 396s | No, timing is just right | Yes (accurate feedback about not going into enough technical detail)| 4/10 | 3/10 | Good product; micro-feedback is good, but needs more specific improvements/judgment (e.g. feedback on tone); consult SMART framework |
