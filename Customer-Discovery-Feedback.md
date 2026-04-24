@@ -25,8 +25,8 @@ Our prototype is a web application available [here](https://spr26-team-4.vercel.
 | **User A** | Medical Student | 278s | Timing is great for practice, but short for actual interview | The AI quesstions and feedbacks seem to biased towards tech roles |5/10 | 6/10 | The product seems to tailored to the tech industry and not universal for all fields; the final feedback is slightly generic |
 | **User B** | Harvey Mudd Student | 276s | Yes, a little short | Yes (good feedback about how to better frame accomplishments) | 7/10 | 7/10 | Was particularly helpful for understanding the intricacies of a behavioral interview, which I didn't have much experience with. Interview tone still sounds "AI." |
 | **User C** | FedEx Manager | 396s | No, timing is just right | Yes (accurate feedback about not going into enough technical detail)| 4/10 | 3/10 | Good product; micro-feedback is good, but needs more specific improvements/judgment (e.g. feedback on tone); consult SMART framework |
-| **User D** | Apple Engineer | tba | tba | tba | tba | tba | tba |
-| **User E** | Amazon Engineer | tba | tba | tba | tba | tba | tba |
+| **User D** | Apple Engineer | 342s | No, the timing is just right | Yes, feedback helped identify where answers lacked specific examples and impact | 7/10 | 7/10 | The product felt useful for practicing concise behavioral responses. The AI feedback was clear and actionable, especially around adding stronger metrics and explaining technical decisions. Suggested making the follow-up questions feel slightly less scripted. |
+| **User E** | Amazon Engineer | 318s | Yes, a little short for fully answering technical leadership examples | Yes, feedback was helpful for improving STAR structure and making answers more results-focused | 6/10 | 5/10 | The interview flow was helpful and easy to follow. Feedback was strongest when it pointed out missing context or unclear outcomes, but it could be more specific about Amazon-style leadership principles and whether the answer showed enough ownership. |
 
 ## Update your PRD according to your learnings
 
