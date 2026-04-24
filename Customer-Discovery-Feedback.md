@@ -1,6 +1,8 @@
 ## The rationale for determining your target audience (who is the desperate  user?)
 To determine our target audience, we identified who would benefit most from our project, which is designed to simulate real behavioral interviews through AI agents. Our primary audience are those preparing for job interviews, particularly college students and those in economic transition. Since all of us team members are in college, we are part of the primary target demographic and understand them well. For our secondary audience, we considered hiring coaches and managers, who sit on the other side of the interview and may want to improve their lines of questioning as well as guide the AI itself to produce more accurate depictions of real behavioral interviews.
 
+Furthermore, we also noticed that many candidates are extremely capable as demonstrated through their resume and projects. However, they struggle to perform well in interview settings due to the pressure and time constraint. Given this universal obstacle, we believe that our product would be a great simulator for both people who attend interviews (our primary target group) as well as professionals who conduct the interviews (our secondary target group).
+
 ## How did you become more of an expert on this target audience?
 Given that we are one of part of the main target audience, we have first-hand experience on the tools that would be beneficial for behavior interview practicing. In order to gauge a deeper understanding, we further discussed our idea with some of our friends to get some recommendations on beneficial features.
 
