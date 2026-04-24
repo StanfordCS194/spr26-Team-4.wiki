@@ -27,3 +27,7 @@ Our prototype is a web application available [here](https://spr26-team-4.vercel.
 | **User C** | FedEx Manager | 396s | No, timing is just right | Yes (accurate feedback about not going into enough technical detail)| 4/10 | 3/10 | Good product; micro-feedback is good, but needs more specific improvements/judgment (e.g. feedback on tone); consult SMART framework |
 | **User D** | Apple Engineer | tba | tba | tba | tba | tba | tba |
 | **User E** | Amazon Engineer | tba | tba | tba | tba | tba | tba |
+
+## Update your PRD according to your learnings
+
+Please find the updates in our PRD in italics.
