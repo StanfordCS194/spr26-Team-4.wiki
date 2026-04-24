@@ -22,7 +22,7 @@ Our prototype is a web application available [here](https://spr26-team-4.vercel.
 
 | Participant | Role | Duration | Feel Short? | Feels Reflective? | AI Clarity | AI Confidence | Other Feedback |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **User A** | Stanford Student | tba | tba | tba | tba | tba | tba |
+| **User A** | Medical Student | 278s | Timing is great for practice, but short for actual interview | The AI quesstions and feedbacks seem to biased towards tech roles |5/10 | 6/10 | The product seems to tailored to the tech industry and not universal for all fields; the final feedback is slightly generic |
 | **User B** | Stanford Student | tba | tba | tba | tba | tba | tba |
 | **User C** | Harvey Mudd Student | 276s | Yes, a little short | Yes (good feedback about how to better frame accomplishments) | 7/10 | 7/10 | Was particularly helpful for understanding the intricacies of a behavioral interview, which I didn't have much experience with. Interview tone still sounds "AI." |
 | **User D** | FedEx Manager | 396s | No, timing is just right | Yes (accurate feedback about not going into enough technical detail)| 4/10 | 3/10 | Good product; micro-feedback is good, but needs more specific improvements/judgment (e.g. feedback on tone); consult SMART framework |
