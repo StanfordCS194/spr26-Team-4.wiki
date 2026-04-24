@@ -4,7 +4,9 @@ To determine our target audience, we identified who would benefit most from our 
 Therefore, we interacted with four people: two are college-aged sophomores at Stanford preparing to interview for jobs next summer, one is a college-aged freshman at Harvey Mudd who is less pressured about jobs than the sophomores but still eager and the other is a Senior Tech Advisor/Manager at FedEx, a Fortune 500 company, who has administered several behavioral interviews before.
 
 ## How did you become more of an expert on this target audience?
-We learned more about our target audience by asking them to demo our product, then asking for feedback on it. 
+Given that we are one of part of the main target audience, we have first-hand experience on the tools that would be beneficial for behavior interview practicing. In order to gauge a deeper understanding, we further discussed our idea with some of our friends to get some recommendations on beneficial features.
+
+Once we gained a rough understanding of the market, we went on ahead to build a prototype to use in the demo. As of right now, we have completed the data collection from out customer feedback. We can now move on to analyzing this data in order to iterate through potential features. We believe that getting continued feedback is extremely valuable and intend to checkin with the same group of customers for a second round of feedback.
 
 ## How many members of the target audience did you interact with in real time?
 We interacted with five members of the target audience in real-time including two college students and three people who work in Fortune 500 corporates. 
