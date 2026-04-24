@@ -10,10 +10,11 @@ We learned more about our target audience by asking them to demo our product, th
 We interacted with five members of the target audience in real-time including two college students and three people who work in Fortune 500 corporates. 
 
 ## What prototypes were you able to get in front of the target audience and how did you measure the response to these prototypes?  What type of data were you able to collect in addition to subjective observations?
+The prototype we were able to obtain was a web application that featured an AI interviewer with a live voice. We tracked passive data (call duration, response latency) and objective AI-generated scores (Clarity/Confidence), as well as the AI summary of the performance. We also asked the user whether the interview felt short, whether they felt it reflected their actual performance, and for other feedback to better incorporate their experiences into improving our product.
 
 
 ## Prototype
-Our prototype is a web application available [here](https://spr26-team-4.vercel.app/). It uses Vapi.ai's API for voice synthesis and an LLM for prompting, built to transcribe the user's microphone input as text to be processed by Vapi.ai, which then outputs a text response leveraging foundation models to provide feedback. We tracked passive data (call duration, response latency) and objective AI-generated scores (Clarity/Confidence), as well as the AI summary of the performance. We also asked the user whether the interview felt short, whether they felt it reflected their actual performance, and other feedback to better incorporate their experiences into improving our product.
+Our prototype is a web application available [here](https://spr26-team-4.vercel.app/). It uses Vapi.ai's API for voice synthesis and an LLM for prompting, built to transcribe the user's microphone input as text to be processed by Vapi.ai, which then outputs a text response leveraging foundation models to provide feedback. 
 
 ## Data Collected
 
