@@ -17,7 +17,6 @@ Our team is going to build a real-time interview simulation app. This app will b
 | **Jerry Xiao** | Software Dev/Architecture, AI/ML, Game Dev (C++, C#) | Creative, curious, learns something new every day | Team-based software collaboration | Communication skills |
 | **Boom Iamphongsai** | General Software Dev, Backend, AI/ML Research | Diligent, motivated, user-focused | Real-world large-scale project experience | End-to-end large-scale dev experience |
 | **Nick Yan** | AI/ML, Backend, Frontend/Database | Dependable, burst-worker | Cross-functional skill acquisition | General end-to-end software dev |
-| **Rupert Lu** | | | | |
 | **Danny Argudo** | AR/VR, AI/ML, Computer Vision, Full-Stack, Systems | Innovative, user-focused, strong builder | Large-scale systems, AI/ML deployment, team collaboration | Limited large-scale systems and cloud experience |
 
 ## Team Member Photos 
@@ -26,7 +25,6 @@ Our team is going to build a real-time interview simulation app. This app will b
 | **Jerry Xiao** | <img width="120" height="150" alt="Screenshot 2026-04-07 at 7 21 38 PM" src="https://github.com/user-attachments/assets/a802b4ef-7e39-415f-98b9-d66fe89fc315" /> |
 | **Boom Iamphongsai** | <img height="150" alt="boom_image" src="https://github.com/user-attachments/assets/a0be2ac4-ff29-4b11-a2af-b26d3edd530c" /> |
 | **Nick Yan** | <img height="150" alt="nick_image" src="https://github.com/StanfordCS194/spr26-Team-4/blob/main/images/nick_cs194w.png" /> |
-| **Rupert Lu** | |
 | **Danny Argudo** | <img width="150" height="150" src="https://github.com/StanfordCS194/spr26-Team-4/blob/d2813bbbc0744fe1645137f467a5f1747061e215/images/danny.JPEG" /> |
 
 ### Initial Product Requirements Document
