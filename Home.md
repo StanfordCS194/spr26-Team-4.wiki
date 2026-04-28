@@ -34,5 +34,4 @@ Our team is going to build a real-time interview simulation app. This app will b
 * Jerry Xiao: jxiao45@stanford.edu
 * Boom Iamphongsai: athipati@stanford.edu
 * Nick Yan: nyan24@stanford.edu
-* Rupert Lu: rupertlu@stanford.edu
 * Danny Argudo: danny06@stanford.edu
