@@ -1,6 +1,7 @@
 ### OKRs
 
 | | Objectives & Key Results | Scores & Notes |
+
 | **Jerry Xiao** | Software Dev/Architecture, AI/ML, Game Dev (C++, C#) | Creative, curious, learns something new every day |
 
 | **Boom Iamphongsai** | General Software Dev, Backend, AI/ML Research | Diligent, motivated, user-focused | Real-world large-scale project experience | End-to-end large-scale dev experience |
