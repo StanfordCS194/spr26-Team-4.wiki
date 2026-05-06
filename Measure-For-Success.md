@@ -9,8 +9,6 @@
 
 ### KPIs
 
-### KPIs
-
 | Key Performance Indicators (KPIs) | Details | Relevant Metrics and Notes |
 |---|---|---|
 | 🟢 KPI 1 (Average interview session duration) | Track how long users spend in a completed AI interview simulation. This helps measure whether users are staying engaged long enough for the product to feel like a realistic practice interview. | Goal: users complete sessions lasting at least **4–6 minutes** in the prototype stage. Longer sessions suggest that users are engaging with the AI interviewer instead of dropping off early. |
