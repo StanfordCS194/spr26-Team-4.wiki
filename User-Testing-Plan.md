@@ -3,17 +3,20 @@ After greetings and thanking them for volunteering to test, let them know that t
 
 ### Setup
 Make sure the application is immediately ready for use before testing.
-- Set up the interview app (frontend + backend).
-- Confirm microphone permissions are enabled.
-- Prepare one sample resume file for testers if they want.
-- Prepare at least two saved previous sessions so testers can evaluate the utility of session history.
-- Open feedback form/issue tracker.
-- Assign one teammate as the observer and note-taker.
 
-Testing environment:
-- Browser: Safari
-- Device: Laptop
-- Audio: Built-in microphone or headphones
+
+- Confirm microphone permissions are enabled. (If headphones are used, a teammate should check that the AI agent can hear them first.)
+- Start the interview app.
+- Make sure the app is sufficiently populated. (at least two saved previous sessions, so testers can evaluate session history; include a sample resume)
+
+#### Feedback
+Assign one teammate as the observer and note-taker. Examples of high-yield metrics to record:
+* Setup: Does the tester know what to do?
+* Transition periods (before/after interview): Can they intuit how to navigate around the app and its different tabs?
+* Interview: Do they think the interview questions match the persona? Can they tell when they're supposed to speak or listen?
+* End of interview: Do they know that the interview has ended?
+* Report: Do they understand the value of the reports, as well as the session history?
+* Final reaction: Would they want to use this app again?
 
 ### Feedback Mechanism
 
