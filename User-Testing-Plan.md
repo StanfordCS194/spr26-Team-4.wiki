@@ -19,6 +19,34 @@ Assign one teammate as the observer and note-taker. Examples of high-yield metri
 * Final reaction: Would they want to use this app again?
 
 ### Feedback Mechanism
+A teammate will take free-form notes as the testers interact with the app. The testers will also be able to submit bugs they encounter via the GitHub issues template as follows:
+
+```
+**Tester Context**
+- First time user? (yes/no)
+- Persona tested? (Tech Lead / Hiring manager)
+
+**Evidence**
+What did the tester do? (steps to reproduce)
+
+**Expected Behavior**
+What did the tester expect would happen?
+
+**Possible Action**
+Any recommendations to the team on how to fix it?
+
+
+**Expected behavior**
+A clear and concise description of what you expected to happen.
+
+**Screenshots**
+If applicable, add screenshots to help explain your problem.
+
+**Additional context**
+Add any other context about the problem here.
+```
+
+After demo day, we will create a groomed issues list labeled by type and priority.
 
 
 ### Plan B
