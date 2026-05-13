@@ -6,7 +6,7 @@ Make sure the application is immediately ready for use before testing.
 
 
 - Confirm microphone permissions are enabled. (If headphones are used, a teammate should check that the AI agent can hear them first.)
-- Start the interview app.
+- Start the interview app. (No need to upload resume; Template is provided)
 - Make sure the app is sufficiently populated. (at least two saved previous sessions, so testers can evaluate session history; include a sample resume)
 
 #### Feedback
