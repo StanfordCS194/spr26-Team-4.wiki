@@ -35,10 +35,6 @@ What did the tester expect would happen?
 **Possible Action**
 Any recommendations to the team on how to fix it?
 
-
-**Expected behavior**
-A clear and concise description of what you expected to happen.
-
 **Screenshots**
 If applicable, add screenshots to help explain your problem.
 
@@ -46,7 +42,19 @@ If applicable, add screenshots to help explain your problem.
 Add any other context about the problem here.
 ```
 
-After demo day, we will create a groomed issues list labeled by type and priority.
+The notes from the demo day are as follows:
+- Seemed to understand implicitly when agent was speaking/listening
+- Micro-feedback; being told that explicitly was a bit clunky
+- Agent is prone to interruption. Could possibly be due to noisy environment but worth investigating
+- Needed some prodding to get the agent to answer the next question. Make the agent take more initiative to lead the conversation while still balancing details from user input
+- Be able to go back through questions; perhaps a list of questions to choose from
+- Be able to copy-paste job description to tailor the interviewer. (company-specific)
+- Sentiment: make it clearer; make it more fine-grained
+- When user interrupts, model should stop. When silence, have model automatically start talking again (maybe some more professional but human-like interruptions)
+- Have the model automatically end the call. (randomly select b/w after it says final words and after the user responds to that)
+- While talking, have a real-time transcript
+
+These have been organized and sorted into issues labeled by type and priority, which can be found in the Issues tab.
 
 
 ### Plan B
