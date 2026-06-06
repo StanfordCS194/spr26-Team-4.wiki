@@ -8,7 +8,7 @@ Team Logo:
 Team Music: [Love You With All My Heart - Crush](https://tinyurl.com/2e449j4m) 
 
 ## Project Synopsis
-Our team is going to build a real-time interview simulation app. This app will be powered with AI voice agents and gives feedback after each session. With a growing customer base, our app will be able to improve our interview question database to become more up-to-date and company-specific. Our software will be a mobile app that is primarily for job interviews, think leetcode for behavioral interviews in all job sectors.
+Technical interviews have LeetCode. Behavioral interviews have StarReady. StarReady is an AI-powered behavioral interview training app where you can practice realistic STAR-style interview questions with tailored AI interviewers. Through actionable feedback, targeted practice, and a realistic interview flow, StarReady will help you build your communication skills and nail your interviews.
 
 ## Team Members
 
