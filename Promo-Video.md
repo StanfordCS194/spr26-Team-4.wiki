@@ -1,1 +1,1 @@
-<iframe width="1280" height="720" src="https://www.youtube.com/embed/2MnQ06THfng" frameborder="0" allowfullscreen></iframe>
+[![StarReady Promo Video](https://img.youtube.com/vi/2MnQ06THfng/hqdefault.jpg)](https://www.youtube.com/watch?v=2MnQ06THfng)
