@@ -27,8 +27,8 @@ Technical interviews have LeetCode. Behavioral interviews have StarReady. StarRe
 | **Nick Yan** | <img height="150" alt="nick_image" src="https://github.com/StanfordCS194/spr26-Team-4/blob/main/images/nick_cs194w.png" /> |
 | **Danny Argudo** | <img width="150" height="150" src="https://github.com/StanfordCS194/spr26-Team-4/blob/d2813bbbc0744fe1645137f467a5f1747061e215/images/danny.JPEG" /> |
 
-### Initial Product Requirements Document
-[Initial PRD](https://docs.google.com/document/d/1rRXSSNDNGweduD9pPRS1R5XXbj0uCnuw3LnHLY25HuY/edit?usp=sharing)
+### Final Product Requirements Document
+[Final PRD](https://docs.google.com/document/d/1rRXSSNDNGweduD9pPRS1R5XXbj0uCnuw3LnHLY25HuY/edit?usp=sharing)
 
 #### Team Communication
 * Jerry Xiao: jxiao45@stanford.edu
