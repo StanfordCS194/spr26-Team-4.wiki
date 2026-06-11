@@ -1,4 +1,4 @@
-Placeholder - will update after software fair
+
 
 ### KPIs
 We tested the current version of StarReady with 10 users, most of which we had already contacted before for the Customer Discovery survey.
@@ -9,3 +9,8 @@ We tested the current version of StarReady with 10 users, most of which we had a
 | 🟢 KPI 3 (Onboarding completion rate) | 7/10 | 9/10 | Measure the proportion of users that complete the 3-question onboarding. | The onboarding didn’t take a lot of time, though a few users noted that they still had to change the choice of the auto-assigned interviewer. Nevertheless, making the questions multiple-choice and having a progress indicator was useful for keeping users engaged. |
 | 🟡 KPI 4 (Average user rating of feedback usefulness) | 7/10 | 6/10 | After each session, ask users to rate how useful the AI feedback was for improving their interview performance. This directly measures whether our core value proposition of personalized interview feedback is working. | Because this feedback was optional, the sample size was small, so more users will be needed to gauge effectiveness. Out of those who responded, they liked having the transcript provided and found it useful for being aware of filler words or going on tangents. |
 | 🔴 KPI 5 (Improvement in user performance score across repeated sessions) | 15–20% | N/A | Track whether users’ AI-generated clarity, confidence, structure, or content scores improve after multiple practice sessions. This measures whether the product helps users make measurable progress over time. This connects directly to our goal of helping users build confidence and perform better in interviews. | We were unable to measure this KPI because the metrics for feedback, such as clarity and confidence, were changed from hardcoded to AI-scored after the customer discovery survey. Nevertheless, users found the AI feedback to be more useful than the first attempt. |
+
+### Summary
+The most important lesson we learned was to reduce friction as much as possible. This explains why the onboarding was so successful; only answering 3 multiple-choice questions and being able to see your progress made it feel easy for users to proceed to the actual interview stage. Similarly, we tuned the AI interview's performance to be as natural as possible by ensuring that the call automatically ended after all questions were asked and that the interviewer should ask natural follow-up questions. (Voice agent performance is a persistent issue that we have always kept our eye on from the beginning.)
+
+Also, getting users through the full experience is not the same as proving that the experience is valuable enough. There was a discrepancy between the percentage of users that completed onboarding and interviews and the qualitative feedback scores of the users. The interview flow itself is another point of concern, as we need to ensure it is engaging; the core value proposition still depends on making the AI feedback feel actionable.
