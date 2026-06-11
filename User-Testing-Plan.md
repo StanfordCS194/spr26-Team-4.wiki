@@ -59,3 +59,6 @@ These have been organized and sorted into issues labeled by type and priority, w
 
 ### Plan B
 If testers get stuck, we will encourage them to continue pushing through it, but vocalize their thoughts for the note-taker and to help them articulate what issues they're having troubles with. After 1-2 minutes of unproductive time, a teammate should help.
+
+### Reflection After Quarter
+Overall, the user testing plan was essential for helping realize some of the gaps in our product. In order to address these concerns, we implemented interviews for multiple sectors, added LiteLLM for model flexibility, and created a functional resume parser.
